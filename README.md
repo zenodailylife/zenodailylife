@@ -8,7 +8,7 @@
 <p align="center">
   <img width="749" height="257" alt="2f2c721b6b40a4117ac91bbca56d1d53 (1)" src="https://github.com/user-attachments/assets/f640a088-ed6e-4cb8-9c58-4a683726566a" />
 
-  will ⠀ / ⠀ ryland   ᵎᵎ ⠀  ⠀ ౨ৎ ⠀   ⠀ he ⠀ / ⠀ she
+  will ⠀ / ⠀ bryan   ᵎᵎ ⠀  ⠀ ౨ৎ ⠀   ⠀ he ⠀ / ⠀ she
 
 𓄼 ⠀⠀ [carrd](https://bonniesboy.carrd.co/) ⠀⠀⠀ [rentry](https://rentry.org/--kuroaka) ⠀⠀⠀ [straw.page](https://bipolarlovino.straw.page/) ⠀⠀ 𓄹
 
