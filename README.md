@@ -10,7 +10,7 @@
 
   will ⠀ / ⠀ bryan   ᵎᵎ ⠀  ⠀ ౨ৎ ⠀   ⠀ he ⠀ / ⠀ she
 
-𓄼 ⠀⠀ [carrd](https://bonniesboy.carrd.co/) ⠀⠀⠀ [rentry](https://rentry.org/--kuroaka) ⠀⠀⠀ [straw.page](https://bipolarlovino.straw.page/) ⠀⠀ 𓄹
+𓄼 ⠀⠀ [carrd](https://bonniesboy.carrd.co/) ⠀⠀⠀ [rentry](https://rentry.org/kennjoriine) ⠀⠀⠀ [straw.page](https://bipolarlovino.straw.page/) ⠀⠀ 𓄹
 
  <div></div>
 
